@@ -1,0 +1,12 @@
+create database studentDB;
+create table student(ID int , Name char(20)  , Age int , Department char(5));
+insert into student values(1,'Ramesh',18,'IT'),(2,'Thiru',19,'AIDS'),(3,'Raju',19,'EI'),(4,'Lohith',18,'ECE'),(5,'Ragu',20,'IT');
+select*from student;
+select Name,Department from student;
+select*from student where Age>18;
+select*from student where Department='ECE';
+update student set Age=20 where ID=4;
+delete from student where ID=1;
+select*from student order by Age asc;
+select distinct(Department) from student;
+select count(*) from student;
